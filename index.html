@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anniversary 5 Months</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Georgia", serif;
+      background-color: #7a2a1c;
+      color: #f5e9d9;
+    }
+
+    .container {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+      box-sizing: border-box;
+      flex-wrap: wrap;
+    }
+
+    .left {
+      width: 55%;
+      min-width: 300px;
+    }
+
+    .title {
+      font-size: 90px;
+      font-style: italic;
+      margin: 0;
+    }
+
+    .subtitle {
+      font-size: 70px;
+      font-style: italic;
+      margin-top: -20px;
+    }
+
+    .photos {
+      margin-top: 40px;
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .photo-box {
+      width: 230px;
+      height: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .caption {
+      font-size: 16px;
+      color: #28a745; /* 💚 ข้อความสีเขียว */
+      margin-top: 8px;
+    }
+
+    .right {
+      width: 35%;
+      min-width: 250px;
+      font-size: 22px;
+    }
+
+    .line {
+      width: 100%;
+      height: 1px;
+      background-color: #f5e9d9;
+      margin: 20px 0;
+    }
+
+    .date-box {
+      border: 1px solid #f5e9d9;
+      padding: 12px 25px;
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+
+    .next-button {
+      background-color: #f5e9d9;
+      color: #7a2a1c;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 40px;
+      display: inline-block;
+      text-decoration: none;
+      font-family: "Georgia", serif;
+      font-style: italic;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .next-button:hover {
+      background-color: #ffe3c6;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- 💚 ฝั่งซ้าย: หัวข้อ + รูปภาพ -->
+    <div class="left">
+      <h1 class="title">anniversary</h1>
+      <h2 class="subtitle">5 months</h2>
+
+      <div class="photos">
+                <div class="photo-box">
+                    <img src="1m.png" alt="photo 1">
+                </div>
+                <div class="photo-box">
+                    <img src="image.png" alt="photo 2">
+        </div>
+      </div>
+    </div>
+
+    <!-- 💚 ฝั่งขวา: ข้อความ + วันที่ + ปุ่ม -->
+    <div class="right">
+      <p>สุขสันต์วันครบรอบ 5 เดือนนะครับคุณแฟน</p>
+      <div class="line"></div>
+      <p>Happy 5 month anniversary darling.</p>
+      <div class="date-box">DECEMBER 12/1/2025</div>
+
+      <!-- 💚 ปุ่มไปหน้าต่อไป -->
+      <a href="gallery.html" class="next-button">ไปยังแกลเลอรี่</a>
+      
+    </div>
+
+ 
+  </div>
+</body>
+</html>

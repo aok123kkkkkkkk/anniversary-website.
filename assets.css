@@ -1,0 +1,23 @@
+.next-button {
+  background-color: #f5e9d9;
+  color: #7a2a1c;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 40px;
+  display: inline-block;
+  text-decoration: none;
+  font-family: "Georgia", serif;
+  font-style: italic;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+.next-button:hover {
+  background-color: #ffe3c6;
+}
+.text-center {
+  text-align: center;
+}
